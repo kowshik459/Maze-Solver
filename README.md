@@ -1,26 +1,42 @@
 # Maze Solver & Generator
 
-An interactive web application that lets users create, generate, and solve mazes using different graph algorithms. The project was built to better understand how maze generation and pathfinding algorithms work by visualizing every step of the process.
+A browser-based maze visualization tool that lets you generate random mazes or create your own, then watch different pathfinding algorithms solve them step by step. The project was built to better understand how graph traversal and shortest-path algorithms work through interactive visualization.
+
+Built using **HTML, CSS, and JavaScript** without any external frameworks.
+
+---
 
 ## Features
 
-- Generate mazes using different algorithms
-- Draw your own custom maze
-- Set custom start and destination cells
-- Visualize the complete pathfinding process
-- Compare different solving algorithms
-- Responsive and easy-to-use interface
+- Draw custom mazes by placing walls directly on the grid
+- Generate random mazes using multiple generation algorithms
+- Visualize pathfinding algorithms with smooth animations
+- Compare how different algorithms explore the same maze
+- Move the start and destination nodes interactively
+- Responsive grid layout that works across different screen sizes
 
-## Algorithms Implemented
+---
 
-### Maze Generation
+## Pathfinding Algorithms
+
+- Breadth-First Search (BFS)
+- Bidirectional BFS
+- Greedy Best-First Search
+- Dijkstra's Algorithm
+- A* Search
+
+---
+
+## Maze Generation Algorithms
+
 - Randomized Depth-First Search
 - Prim's Algorithm
 - Kruskal's Algorithm
+- Wilson's Algorithm
+- Aldous-Broder Algorithm
+- Recursive Division
 
-### Maze Solving
-- Breadth-First Search (BFS)
-- Dijkstra's Algorithm
+---
 
 ## Tech Stack
 
@@ -28,54 +44,78 @@ An interactive web application that lets users create, generate, and solve mazes
 - CSS3
 - JavaScript (ES6)
 
+---
+
 ## Project Structure
 
 ```
 Maze-Solver/
 │── index.html
 │── css/
+│   ├── style.css
+│   ├── menu.css
+│   └── ...
+│
 │── js/
-│── resources/
+│   ├── maze_generators.js
+│   ├── maze_solvers.js
+│   ├── visualizer.js
+│   ├── menu.js
+│   └── script.js
+│
 └── README.md
 ```
 
-## Getting Started
+---
 
-1. Clone the repository
+## Running the Project
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/Maze-Solver.git
+git clone <repository-url>
+cd Maze-Solver
 ```
 
-2. Open the project folder.
+Open `index.html` directly in your browser.
 
-3. Launch `index.html` in your browser.
+## How It Works
 
-No additional setup or installation is required.
-
-## What I Learned
-
-While building this project, I gained hands-on experience with:
-
-- Graph traversal algorithms
-- Pathfinding techniques
-- Maze generation algorithms
-- DOM manipulation
-- Event-driven programming
-- JavaScript animations and visualization
-
-## Future Improvements
-
-- Add A* Search algorithm
-- Support weighted mazes
-- Adjustable animation speed
-- More maze generation techniques
-- Mobile-friendly controls
-
-## Screenshots
-
-Add screenshots or a short GIF here to showcase the visualization.
+- **maze_generators.js** contains the maze generation algorithms.
+- **maze_solvers.js** implements all pathfinding algorithms.
+- **visualizer.js** controls the animation and visualization of algorithm execution.
+- **menu.js** and **script.js** handle user interactions and grid management.
+- The CSS files manage the layout, grid styling, and interface.
 
 ---
 
-If you found this project interesting, feel free to explore it or suggest improvements.
+## What I Learned
+
+Developing this project helped me gain practical experience with:
+
+- Graph traversal and shortest-path algorithms
+- Maze generation techniques
+- JavaScript DOM manipulation
+- Event-driven programming
+- Interactive visualization
+- Algorithm animation and performance optimization
+
+---
+
+## Future Improvements
+
+- Adjustable animation speed
+- Weighted maze support
+- Additional pathfinding algorithms
+- Mobile-friendly controls
+- Performance improvements for larger grids
+
+---
+
+## Preview
+
+You can generate a maze, choose any supported pathfinding algorithm, and watch the visualization in real time to compare how each algorithm explores the grid and reaches the destination.
+
+---
+
+If you have suggestions or ideas for improving the project, feel free to open an issue or submit a pull request.
